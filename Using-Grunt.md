@@ -1,4 +1,4 @@
-Dashicons uses [Grunt] (https://gruntjs.com/) to build the font and SVG sprites. Below are instructions on how to install and run Grunt.
+Dashicons uses [Grunt](https://gruntjs.com/) to build the font and SVG sprites. Below are instructions on how to install and run Grunt.
 
 ## Installing Node Package Manager
 
